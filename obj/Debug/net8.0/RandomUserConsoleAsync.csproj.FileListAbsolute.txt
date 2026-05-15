@@ -1,0 +1,14 @@
+C:\Users\luish\OneDrive\Escritorio\backendlearn\RandomUserConsoleAsync\RandomUserConsoleAsync\bin\Debug\net8.0\RandomUserConsoleAsync.exe
+C:\Users\luish\OneDrive\Escritorio\backendlearn\RandomUserConsoleAsync\RandomUserConsoleAsync\bin\Debug\net8.0\RandomUserConsoleAsync.deps.json
+C:\Users\luish\OneDrive\Escritorio\backendlearn\RandomUserConsoleAsync\RandomUserConsoleAsync\bin\Debug\net8.0\RandomUserConsoleAsync.runtimeconfig.json
+C:\Users\luish\OneDrive\Escritorio\backendlearn\RandomUserConsoleAsync\RandomUserConsoleAsync\bin\Debug\net8.0\RandomUserConsoleAsync.dll
+C:\Users\luish\OneDrive\Escritorio\backendlearn\RandomUserConsoleAsync\RandomUserConsoleAsync\bin\Debug\net8.0\RandomUserConsoleAsync.pdb
+C:\Users\luish\OneDrive\Escritorio\backendlearn\RandomUserConsoleAsync\RandomUserConsoleAsync\obj\Debug\net8.0\RandomUserConsoleAsync.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luish\OneDrive\Escritorio\backendlearn\RandomUserConsoleAsync\RandomUserConsoleAsync\obj\Debug\net8.0\RandomUserConsoleAsync.AssemblyInfoInputs.cache
+C:\Users\luish\OneDrive\Escritorio\backendlearn\RandomUserConsoleAsync\RandomUserConsoleAsync\obj\Debug\net8.0\RandomUserConsoleAsync.AssemblyInfo.cs
+C:\Users\luish\OneDrive\Escritorio\backendlearn\RandomUserConsoleAsync\RandomUserConsoleAsync\obj\Debug\net8.0\RandomUserConsoleAsync.csproj.CoreCompileInputs.cache
+C:\Users\luish\OneDrive\Escritorio\backendlearn\RandomUserConsoleAsync\RandomUserConsoleAsync\obj\Debug\net8.0\RandomUserConsoleAsync.dll
+C:\Users\luish\OneDrive\Escritorio\backendlearn\RandomUserConsoleAsync\RandomUserConsoleAsync\obj\Debug\net8.0\refint\RandomUserConsoleAsync.dll
+C:\Users\luish\OneDrive\Escritorio\backendlearn\RandomUserConsoleAsync\RandomUserConsoleAsync\obj\Debug\net8.0\RandomUserConsoleAsync.pdb
+C:\Users\luish\OneDrive\Escritorio\backendlearn\RandomUserConsoleAsync\RandomUserConsoleAsync\obj\Debug\net8.0\RandomUserConsoleAsync.genruntimeconfig.cache
+C:\Users\luish\OneDrive\Escritorio\backendlearn\RandomUserConsoleAsync\RandomUserConsoleAsync\obj\Debug\net8.0\ref\RandomUserConsoleAsync.dll
